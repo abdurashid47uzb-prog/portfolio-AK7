@@ -3,178 +3,483 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio-AK7 - Abdurashidning shaxsiy portfolio sayti">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Portfolio-AK7 | Abdurashid">
-    <meta property="og:image" content="./images/hero.png">
-    <meta name="theme-color" content="#1769ff">
-    <title>Portfolio-AK7 | Abdurashid</title>
-    <script>
-        try {
-            var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-            document.documentElement.setAttribute("data-theme", t);
-        } catch (e) {}
-    </script>
+    <meta name="theme-color" content="#111216">
+    <meta name="description" content="Abdurashid Khabibullaev — AK7 portfolio">
+    <title>AK7 — Abdurashid Khabibullaev</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="./css/style.css">
-    <link rel="stylesheet" href="./css/responsive.css">
-    <link rel="icon" href="./images/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
-<a href="#main" class="skip" data-i18n="skip">Asosiy qismga o'tish</a>
-<div class="progress" id="progress"></div>
 
-<header class="header">
-    <div class="container">
-        <a href="#home" class="logo">Portfolio<span>-AK7</span></a>
-        <nav class="navbar" id="navbar" aria-label="Menu">
-            <a href="#home" class="active" data-i18n="nHome">Bosh sahifa</a>
-            <a href="#about" data-i18n="nAbout">Men haqimda</a>
-            <a href="#education" data-i18n="nEdu">Ta'lim</a>
-            <a href="#skills" data-i18n="nSkills">Ko'nikmalar</a>
-            <a href="#projects" data-i18n="nProj">Loyihalar</a>
-            <a href="#contact" data-i18n="nContact">Bog'lanish</a>
-        </nav>
-        <button class="theme-btn" id="themeBtn" type="button"><img src="./images/dark.png" alt=""></button>
-        <div class="lang" role="group" aria-label="Language">
-            <button type="button" data-lang="uz">UZ</button>
-            <button type="button" data-lang="ru">RU</button>
-            <button type="button" data-lang="en">EN</button>
-        </div>
-        <a href="#contact" class="header-btn" data-i18n="nContact">Bog'lanish</a>
-        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navbar">Menu</button>
-    </div>
-</header>
+    <div class="progress-line" id="progress"></div>
 
-<main id="main">
-    <section class="hero" id="home">
-        <canvas id="bgCanvas" aria-hidden="true"></canvas>
-        <div class="container">
-            <div class="hero-content">
-                <span class="hero-subtitle" data-i18n="sub">Assalomu alaykum! Men bilan tanishing</span>
-                <h1 data-i18n="hi">Salom, men <span>Abdurashid</span></h1>
-                <h2 aria-live="off"><span id="typed"></span><span class="cursor" aria-hidden="true">|</span></h2>
-                <p data-i18n="heroP">Mening shaxsiy portfolio saytimga xush kelibsiz! Men hozirda IT sohasini o'rganmoqdaman. Zamonaviy, chiroyli va foydalanuvchilar uchun qulay web-saytlar yaratishga qiziqaman. Har kuni yangi bilim va tajribalar orttirib, o'z ustimda ishlayman.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn primary-btn" data-i18n="btnProj">Loyihalarim</a>
-                    <a href="#contact" class="btn secondary-btn" data-i18n="btnContact">Men bilan bog'lanish</a>
-                </div>
-                <div class="hero-socials">
-                    <a href="https://instagram.com/_khabibullaev_7" target="_blank" rel="noopener">Instagram</a>
-                    <a href="https://t.me/Joker_7a" target="_blank" rel="noopener">Telegram</a>
-                    <a href="https://github.com/abdurashid47uzb-prog" target="_blank" rel="noopener">GitHub</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <div class="image-box"><img src="./images/Неоновый портрет разработчика Portfolio-AK7.png" alt="Abdurashid" data-i18n-alt="altHero" width="340" height="408"></div>
-                <div class="code-card" aria-hidden="true"><div class="dots"><i></i><i></i><i></i></div>
-<pre><span class="k">const</span> dev = {
-  name: <span class="s">"Abdurashid"</span>,
-  stack: [<span class="s">"HTML"</span>,<span class="s">"CSS"</span>,<span class="s">"JS"</span>]
-};</pre></div>
-                <div class="floating-card"><span>AK7</span><p>Creative Developer</p></div>
-            </div>
-        </div>
-    </section>
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo">AK7<span>.</span></a>
 
-    <section class="stats">
-        <div class="container stats-grid">
-            <div><b data-count="8">0</b><span data-i18n="stProj">Loyiha</span></div>
-            <div><b data-count="4">0</b><span data-i18n="stTech">Texnologiya</span></div>
-            <div><b data-count="365">0</b><span data-i18n="stDays">Kunlik o'rganish</span></div>
-            <div><b data-count="100" data-suffix="%">0</b><span data-i18n="stInt">Qiziqish</span></div>
-        </div>
-    </section>
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="nav-link active" data-i18n="home">Bosh sahifa</a>
+                <a href="#about" class="nav-link" data-i18n="about">Men haqimda</a>
+                <a href="#projects" class="nav-link" data-i18n="projects">Loyihalar</a>
+                <a href="#skills" class="nav-link" data-i18n="skills">Ko‘nikmalar</a>
+                <a href="#contact" class="nav-link" data-i18n="contact">Aloqa</a>
+            </nav>
 
-    <section class="about" id="about">
-        <div class="container">
-            <div class="section-title"><span data-i18n="nAbout">Men haqimda</span><h2 data-i18n="abH">O'zim haqimda qisqacha</h2></div>
-            <div class="about-content">
-                <div class="about-image"><img src="./images/Современная студия веб-дизайна AK7.png" alt="" data-i18n-alt="altAbout" loading="lazy"></div>
-                <div class="about-text">
-                    <h3 data-i18n="abName">Men Abdurashid Khabibullaev</h3>
-                    <p data-i18n="ab1">Men IT sohasiga qiziqadigan va kelajakda kuchli dasturchi bo'lishni maqsad qilgan o'quvchiman.</p>
-                    <p data-i18n="ab2">Hozirda Sazu Academy'da IT yo'nalishida tahsil olyapman. Dasturlash, web-dizayn va zamonaviy texnologiyalarni o'rganish mening asosiy qiziqishlarimdan biridir.</p>
-                    <p data-i18n="ab3">Men uchun har bir yangi loyiha yangi tajriba va yangi imkoniyatdir.</p>
-                    <a href="#contact" class="btn primary-btn" data-i18n="nContact">Bog'lanish</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="education" id="education">
-        <div class="container">
-            <div class="section-title"><span data-i18n="nEdu">Ta'lim</span><h2 data-i18n="edH">Mening ta'lim yo'lim</h2></div>
-            <div class="education-content">
-                <div class="education-card">
-                    <div class="education-number">01</div><h3>Sazu Academy</h3><span data-i18n="ed1S">IT yo'nalishi</span>
-                    <p data-i18n="ed1P">Hozirda Sazu Academy'da IT sohasida tahsil olyapman. Dasturlash va web texnologiyalarini o'rganmoqdaman.</p>
-                    <span class="education-status" data-i18n="ed1St">Davom etmoqda</span>
-                </div>
-                <div class="education-card">
-                    <div class="education-number">02</div><h3 data-i18n="ed2T">English Language</h3><span data-i18n="ed2S">Ingliz tili</span>
-                    <p data-i18n="ed2P">IT bilimlarimni yanada rivojlantirish va xalqaro imkoniyatlarga erishish uchun ingliz tilini ham o'rganmoqchiman.</p>
-                    <span class="education-status" data-i18n="ed2St">Rivojlanish jarayonida</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="skills" id="skills">
-        <div class="container">
-            <div class="section-title"><span data-i18n="nSkills">Ko'nikmalar</span><h2 data-i18n="skH">Men o'rganayotgan texnologiyalar</h2></div>
-            <div class="skills-content">
-                <div class="skill-card"><h3>HTML5</h3><p data-i18n="sk1">Web sahifalar tuzilishini yaratish</p><div class="bar" role="img" aria-label="85%"><i style="--w:85%"></i></div></div>
-                <div class="skill-card"><h3>CSS3</h3><p data-i18n="sk2">Saytlarga dizayn va animatsiyalar berish</p><div class="bar" role="img" aria-label="75%"><i style="--w:75%"></i></div></div>
-                <div class="skill-card"><h3>JavaScript</h3><p data-i18n="sk3">Saytlarni interaktiv qilish</p><div class="bar" role="img" aria-label="55%"><i style="--w:55%"></i></div></div>
-                <div class="skill-card"><h3>Responsive Design</h3><p data-i18n="sk4">Barcha qurilmalarga mos saytlar yaratish</p><div class="bar" role="img" aria-label="70%"><i style="--w:70%"></i></div></div>
-            </div>
-        </div>
-    </section>
-
-    <section class="projects" id="projects">
-        <div class="container">
-            <div class="section-title"><span data-i18n="nProj">Loyihalarim</span><h2 id="projTitle">Mening loyihalarim</h2></div>
-            <div class="projects-content" id="projectsGrid"></div>
-        </div>
-    </section>
-
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="section-title"><span data-i18n="nContact">Bog'lanish</span><h2 data-i18n="ctH">Men bilan bog'laning</h2></div>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3 data-i18n="ctT">Hamkorlikka tayyorman!</h3>
-                    <p data-i18n="ctP">Agar mening loyihalarim sizga yoqqan bo'lsa yoki men bilan bog'lanmoqchi bo'lsangiz, quyidagi ijtimoiy tarmoqlar orqali murojaat qilishingiz mumkin.</p>
-                    <div class="contact-links">
-                        <a href="https://t.me/Joker_7a" target="_blank" rel="noopener">Telegram</a>
-                        <a href="https://www.instagram.com/_khabibullaev_7" target="_blank" rel="noopener">Instagram</a>
-                        <a href="https://github.com/abdurashid47uzb-prog" target="_blank" rel="noopener">GitHub</a>
+            <div class="header-right">
+                <div class="language">
+                    <button class="language-current" id="languageCurrent">UZ <span>⌄</span></button>
+                    <div class="language-list" id="languageList">
+                        <button class="lang-btn active" data-lang="uz">O‘zbekcha</button>
+                        <button class="lang-btn" data-lang="ru">Русский</button>
+                        <button class="lang-btn" data-lang="en">English</button>
                     </div>
                 </div>
-                <form class="contact-form" id="contactForm" novalidate>
-                    <input type="text" name="name" autocomplete="name" data-i18n-ph="phName" placeholder="Ismingiz" aria-label="Ismingiz" required>
-                    <input type="email" name="email" autocomplete="email" data-i18n-ph="phEmail" placeholder="Email manzilingiz" aria-label="Email" required>
-                    <input type="text" name="subject" data-i18n-ph="phSubj" placeholder="Mavzu" aria-label="Mavzu" required>
-                    <textarea name="message" data-i18n-ph="phMsg" placeholder="Xabaringizni yozing..." aria-label="Xabar" required></textarea>
-                    <button type="submit" class="btn primary-btn" data-i18n="send">Telegram orqali yuborish</button>
-                    <p class="form-status" id="formStatus" role="status"></p>
-                </form>
+
+                <a href="#contact" class="header-cta">
+                    <span data-i18n="connect">Bog‘lanish</span>
+                    <b>↗</b>
+                </a>
+
+                <button class="menu-btn" id="menuBtn" aria-label="Menyu">
+                    <span></span><span></span>
+                </button>
             </div>
         </div>
-    </section>
-</main>
+    </header>
 
-<footer class="footer">
-    <div class="container">
-        <a href="#home" class="footer-logo">Portfolio<span>-AK7</span></a>
-        <p data-i18n="rights">© 2026 Portfolio-AK7. Barcha huquqlar himoyalangan.</p>
-        <a href="#home" class="back-to-top" data-i18n="up">Yuqoriga</a>
-    </div>
-</footer>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-light"></div>
 
-<script src="./js/main.js"></script>
+            <div class="container hero-inner">
+                <div class="hero-main">
+                    <div class="eyebrow">
+                        <span></span>
+                        <p data-i18n="hello">Salom, men</p>
+                    </div>
+
+                    <h1>
+                        <span data-i18n="web">Web</span>
+                        <span data-i18n="developer">dasturchiman</span>
+                        <span class="stroke-text">AK7.</span>
+                    </h1>
+
+                    <p class="hero-description" data-i18n="heroText">
+                        G‘oyalarni zamonaviy, tez va chiroyli raqamli mahsulotlarga aylantiraman.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="orange-btn">
+                            <span data-i18n="seeProjects">Loyihalarimni ko‘rish</span>
+                            <b>↗</b>
+                        </a>
+                        <a href="#about" class="simple-link">
+                            <span data-i18n="aboutMe">Men haqimda</span>
+                            <b>↓</b>
+                        </a>
+                    </div>
+
+                    <div class="hero-footer">
+                        <div class="social-links">
+                            <a href="https://t.me/" target="_blank" rel="noopener">TG</a>
+                            <a href="https://instagram.com/" target="_blank" rel="noopener">IG</a>
+                            <a href="https://github.com/" target="_blank" rel="noopener">GH</a>
+                        </div>
+                        <div class="hero-number">01 <span></span> 04</div>
+                    </div>
+                </div>
+
+                <div class="hero-aside">
+                    <h2 data-i18n="heroAside">Dizayn va kod orasidagi mukammal garmoniya.</h2>
+                    <a href="#projects" class="work-link">
+                        <span data-i18n="viewWork">ISHLARNI KO‘RISH</span>
+                        <b>↓</b>
+                    </a>
+                </div>
+
+                <div class="hero-watermark">PORTFOLIO — 2026</div>
+            </div>
+        </section>
+
+        <section class="statistics">
+            <div class="container statistics-grid">
+                <div class="stat">
+                    <strong data-count="11">0</strong>
+                    <span data-i18n="statOne">Loyihalar</span>
+                </div>
+                <div class="stat">
+                    <strong data-count="3">0</strong>
+                    <span data-i18n="statTwo">Tillar</span>
+                </div>
+                <div class="stat">
+                    <strong data-count="4">0</strong>
+                    <span data-i18n="statThree">Asosiy texnologiyalar</span>
+                </div>
+                <div class="stat stat-message">
+                    <span data-i18n="statText">Har bir loyiha — yangi tajriba.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">01 / ABOUT</span>
+                    <h2 data-i18n="aboutTitle">Men haqimda<span>.</span></h2>
+                    <p data-i18n="aboutSubtitle">Texnologiya, dizayn va ijod bir nuqtada.</p>
+                </div>
+
+                <div class="about-layout">
+                    <div class="about-main reveal">
+                        <span class="small-label" data-i18n="who">MEN KIMMAN?</span>
+                        <h3 data-i18n="aboutHeading">Salom! Men Abdurashid.</h3>
+                        <p data-i18n="aboutDescription">
+                            Men zamonaviy web-saytlar yaratishga qiziqadigan dasturchiman.
+                            Har bir loyihada chiroyli dizayn, toza kod va qulay foydalanishga
+                            e’tibor beraman.
+                        </p>
+                        <div class="about-watermark">AK7<span>.</span></div>
+                    </div>
+
+                    <div class="about-column">
+                        <div class="about-small reveal">
+                            <span class="small-label" data-i18n="education">TA’LIM</span>
+                            <h3>Sazu Academy</h3>
+                            <p data-i18n="educationText">IT yo‘nalishida bilim va tajribamni oshirib bormoqdaman.</p>
+                        </div>
+                        <div class="about-small about-highlight reveal">
+                            <span class="small-label" data-i18n="direction">YO‘NALISH</span>
+                            <h3>Frontend Developer</h3>
+                            <p>HTML · CSS · JavaScript</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-heading project-heading reveal">
+                    <div>
+                        <span class="section-label">02 / SELECTED WORK</span>
+                        <h2 data-i18n="projectTitle">Tanlangan loyihalar<span>.</span></h2>
+                        <p data-i18n="projectSubtitle">Men yaratgan web-saytlar va raqamli mahsulotlar.</p>
+                    </div>
+                    <span class="project-years">2024 — 2026</span>
+                </div>
+
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all" data-i18n="all">Barchasi</button>
+                    <button class="filter-btn" data-filter="website" data-i18n="websites">Web-saytlar</button>
+                    <button class="filter-btn" data-filter="platform" data-i18n="platforms">Platformalar</button>
+                    <button class="filter-btn" data-filter="game" data-i18n="games">O‘yinlar</button>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- 01 -->
+                    <article class="project-card" data-category="website">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#192a56,#304b91)">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1400&q=90" alt="AK7 MARKET" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">ONLINE SHOP</span>
+                                    <span class="project-number">01 / 11</span>
+                                </div>
+                                <h3>AK7 MARKET</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>AK7 MARKET / 2026</h3>
+                                <p data-proj-uz="Online savdo platformasi" data-proj-ru="Платформа интернет-магазина" data-proj-en="Online shopping platform">Online savdo platformasi</p>
+                            </div>
+                            <a class="project-action" href="https://ak7-market.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 02 -->
+                    <article class="project-card" data-category="website">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#202a35,#526477)">
+                            <img src="./images/zeekr.jpg" alt="ZEEKR 9X" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">AUTOMOTIVE</span>
+                                    <span class="project-number">02 / 11</span>
+                                </div>
+                                <h3>ZEEKR 9X</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>ZEEKR 9X / 2026</h3>
+                                <p data-proj-uz="ZEEKR avtomobil taqdimoti" data-proj-ru="Презентация автомобиля ZEEKR" data-proj-en="ZEEKR car showcase">ZEEKR avtomobil taqdimoti</p>
+                            </div>
+                            <a class="project-action" href="https://zeekrx9.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 03 -->
+                    <article class="project-card" data-category="platform">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#174d40,#277f65)">
+                            <img src="./images/sazu.jpg" alt="SAZU ACADEMY" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">EDUCATION</span>
+                                    <span class="project-number">03 / 11</span>
+                                </div>
+                                <h3>SAZU ACADEMY</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>SAZU ACADEMY / 2026</h3>
+                                <p data-proj-uz="O‘quv markazi web-sayti" data-proj-ru="Сайт учебного центра" data-proj-en="Education center website">O‘quv markazi web-sayti</p>
+                            </div>
+                            <a class="project-action" href="https://sazu-academy-green.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 04 -->
+                    <article class="project-card" data-category="website">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#4c3025,#a56b42)">
+                            <img src="./images/gumma.jpg" alt="GUMMA XONIM" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">FOOD & RESTAURANT</span>
+                                    <span class="project-number">04 / 11</span>
+                                </div>
+                                <h3>GUMMA XONIM</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>GUMMA XONIM / 2026</h3>
+                                <p data-proj-uz="Shashlik va taomlar buyurtmasi" data-proj-ru="Заказ шашлыка и блюд" data-proj-en="Shashlik and food ordering">Shashlik va taomlar buyurtmasi</p>
+                            </div>
+                            <a class="project-action" href="https://gumma-xonim-teal.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 05 -->
+                    <article class="project-card" data-category="website">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#643e57,#b78b9c)">
+                            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1400&q=90" alt="FAYZ COSMETICS" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">BEAUTY SHOP</span>
+                                    <span class="project-number">05 / 11</span>
+                                </div>
+                                <h3>FAYZ COSMETICS</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>FAYZ COSMETICS / 2026</h3>
+                                <p data-proj-uz="Kosmetika internet do‘koni" data-proj-ru="Интернет-магазин косметики" data-proj-en="Online cosmetics store">Kosmetika internet do‘koni</p>
+                            </div>
+                            <a class="project-action" href="https://fayz-cosmetics.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 06 -->
+                    <article class="project-card" data-category="platform">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#1d3449,#356b91)">
+                            <img src="./images/nomer.jpg" alt="AUTO NOMER UZB" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">AUTO SERVICE</span>
+                                    <span class="project-number">06 / 11</span>
+                                </div>
+                                <h3>AUTO NOMER UZB</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>AUTO NOMER UZB / 2026</h3>
+                                <p data-proj-uz="Avtomobil raqamlari platformasi" data-proj-ru="Платформа автомобильных номеров" data-proj-en="Car number platform">Avtomobil raqamlari platformasi</p>
+                            </div>
+                            <a class="project-action" href="https://auto-nomer-uzb.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 07 -->
+                    <article class="project-card" data-category="website">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#173f32,#286e4c)">
+                            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1400&q=90" alt="STARBUCKS" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">LANDING PAGE</span>
+                                    <span class="project-number">07 / 11</span>
+                                </div>
+                                <h3>STARBUCKS</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>STARBUCKS / 2026</h3>
+                                <p data-proj-uz="Coffee shop web-sayti" data-proj-ru="Сайт кофейни" data-proj-en="Coffee shop website">Coffee shop web-sayti</p>
+                            </div>
+                            <a class="project-action" href="https://starbucks-giiw.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 08 -->
+                    <article class="project-card" data-category="website">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#25315b,#5366a4)">
+                            <img src="./images/snowix-team.jpg" alt="SNOWIX TEAM" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">TEAM WEBSITE</span>
+                                    <span class="project-number">08 / 11</span>
+                                </div>
+                                <h3>SNOWIX TEAM</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>SNOWIX TEAM / 2026</h3>
+                                <p data-proj-uz="Jamoa uchun web-sayt" data-proj-ru="Сайт команды" data-proj-en="Team website">Jamoa uchun web-sayt</p>
+                            </div>
+                            <a class="project-action" href="https://snowix-team-gamma.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 09 -->
+                    <article class="project-card" data-category="platform">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#173b3d,#277e7b)">
+                            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1400&q=90" alt="SAZU TEST" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">EDTECH</span>
+                                    <span class="project-number">09 / 11</span>
+                                </div>
+                                <h3>SAZU TEST</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>SAZU TEST / 2026</h3>
+                                <p data-proj-uz="Ingliz tili va IT test platformasi" data-proj-ru="Платформа тестов по английскому и IT" data-proj-en="English and IT testing platform">Ingliz tili va IT test platformasi</p>
+                            </div>
+                            <a class="project-action" href="https://sazu-academy-testcom.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 10 -->
+                    <article class="project-card" data-category="game">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#3d2020,#8d3930)">
+                            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1400&q=90" alt="UZB GTA" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">BROWSER GAME</span>
+                                    <span class="project-number">10 / 11</span>
+                                </div>
+                                <h3>UZB GTA</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>UZB GTA / 2026</h3>
+                                <p data-proj-uz="O‘zbekiston uslubidagi o‘yin loyihasi" data-proj-ru="Игровой проект в стиле Узбекистана" data-proj-en="Uzbekistan-themed game project">O‘zbekiston uslubidagi o‘yin loyihasi</p>
+                            </div>
+                            <a class="project-action" href="https://uzb-gta.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- 11 -->
+                    <article class="project-card" data-category="website">
+                        <div class="project-cover" style="--project-gradient:linear-gradient(135deg,#263b52,#47789d)">
+                            <img src="./images/images.jpg" alt="PATRICK JANE" loading="lazy">
+                            <div class="project-overlay">
+                                <div class="project-top">
+                                    <span class="project-tag">WEB PROJECT</span>
+                                    <span class="project-number">11 / 11</span>
+                                </div>
+                                <h3>PATRICK JANE</h3>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div>
+                                <h3>PATRICK JANE / 2026</h3>
+                                <p data-proj-uz="Patrick Jane web-loyihasi" data-proj-ru="Веб-проект Patrick Jane" data-proj-en="Patrick Jane web project">Patrick Jane web-loyihasi</p>
+                            </div>
+                            <a class="project-action" href="https://patrick-jane-chi.vercel.app/" target="_blank" rel="noopener" data-i18n="view">LOYIHANI KO‘RISH ↗</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">03 / EXPERTISE</span>
+                    <h2 data-i18n="skillTitle">Mening ko‘nikmalarim<span>.</span></h2>
+                    <p data-i18n="skillSubtitle">Loyihalar yaratishda foydalanadigan texnologiyalarim.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card reveal">
+                        <span class="skill-index">01</span>
+                        <div class="skill-icon">HTML</div>
+                        <h3>HTML5</h3>
+                        <p data-i18n="htmlText">Tartibli va semantik sahifa tuzilishi.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <span class="skill-index">02</span>
+                        <div class="skill-icon">CSS</div>
+                        <h3>CSS3</h3>
+                        <p data-i18n="cssText">Zamonaviy dizayn va moslashuvchan sahifalar.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <span class="skill-index">03</span>
+                        <div class="skill-icon">JS</div>
+                        <h3>JavaScript</h3>
+                        <p data-i18n="jsText">Interaktiv va dinamik funksiyalar.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <span class="skill-index">04</span>
+                        <div class="skill-icon">UI</div>
+                        <h3>UI / UX</h3>
+                        <p data-i18n="uiText">Qulay va tushunarli interfeys yaratish.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="contact-box reveal">
+                    <div class="contact-content">
+                        <span class="section-label">04 / CONTACT</span>
+                        <h2 data-i18n="contactTitle">Birgalikda ajoyib loyiha yaratamiz<span>.</span></h2>
+                        <p data-i18n="contactText">Loyiha yoki hamkorlik bo‘yicha taklifingiz bormi? Men bilan bog‘laning.</p>
+                        <a href="https://t.me/Joker_7a" target="_blank" rel="noopener" class="orange-btn">
+                            <span data-i18n="telegram">Telegram orqali bog‘lanish</span>
+                            <b>↗</b>
+                        </a>
+                    </div>
+                    <div class="contact-art">
+                        <div class="contact-ring ring-one"></div>
+                        <div class="contact-ring ring-two"></div>
+                        <div class="contact-center">AK7<span>.</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <a href="#home" class="logo">AK7<span>.</span></a>
+            <p>© 2026 Abdurashid Khabibullaev. <span data-i18n="rights">Barcha huquqlar himoyalangan.</span></p>
+            <a href="#home" class="back-top" id="backTop">↑</a>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
